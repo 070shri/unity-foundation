@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate - Unity Foundation</title>
+     <link rel="icon" type="image/png" href="image.png">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-hands-helping"></i>
+                <span>Unity Foundation</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="donate.html" class="nav-link donate-btn active">Donate</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Make a Difference Today</h1>
+            <p>Your generosity can transform lives and build stronger communities</p>
+        </div>
+    </section>
+
+    <section class="donation-stats-section">
+        <div class="container">
+            <div class="donation-impact">
+                <h2>Our Donation Impact</h2>
+                <div class="impact-stats-grid">
+                    <div class="impact-stat-item">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number" id="totalDonors">100+</div>
+                            <div class="stat-label">Total Donors</div>
+                        </div>
+                    </div>
+                    <div class="impact-stat-item">
+                        <div class="stat-icon">
+                            <i class="fas fa-rupee-sign"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number" id="totalAmount">₹10,000</div>
+                            <div class="stat-label">Amount Raised</div>
+                        </div>
+                    </div>
+                    <div class="impact-stat-item">
+                        <div class="stat-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number" id="livesImpacted">50+</div>
+                            <div class="stat-label">Lives Impacted</div>
+                        </div>
+                    </div>
+                    <div class="impact-stat-item">
+                        <div class="stat-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number">This Month</div>
+                            <div class="stat-label">₹999</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="donation-form-section">
+        <div class="container">
+            <div class="donation-wrapper">
+                <div class="donation-info">
+                    <h2>Why Your Donation Matters</h2>
+                    <div class="donation-examples">
+                        <div class="example-item">
+                            <div class="example-amount">₹500</div>
+                            <div class="example-impact">Can provide school supplies for 2 children for a month</div>
+                        </div>
+                        <div class="example-item">
+                            <div class="example-amount">₹1,000</div>
+                            <div class="example-impact">Can sponsor nutritious meals for 10 children for a week</div>
+                        </div>
+                        <div class="example-item">
+                            <div class="example-amount">₹2,500</div>
+                            <div class="example-impact">Can fund vocational training for 1 woman for a month</div>
+                        </div>
+                        <div class="example-item">
+                            <div class="example-amount">₹5,000</div>
+                            <div class="example-impact">Can provide healthcare camp for 50 people</div>
+                        </div>
+                    </div>
+
+                    <div class="tax-benefit">
+                        <div class="tax-icon">
+                            <i class="fas fa-file-invoice"></i>
+                        </div>
+                        <div class="tax-text">
+                            <h3>Tax Benefits</h3>
+                            <p>All donations to Unity Foundation are eligible for 50% tax deduction under Section 80G of the Income Tax Act. We provide official receipts for all contributions.</p>
+                        </div>
+                    </div>
+
+                    <div class="security-info">
+                        <div class="security-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="security-text">
+                            <h3>Secure Donations</h3>
+                            <p>Your donation is secure and encrypted. We use industry-standard security measures to protect your personal and financial information.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="donation-form-container">
+                    <form class="donation-form" id="donationForm">
+                        <h2>Donate Now</h2>
+                        <p>Every contribution counts towards building a better tomorrow</p>
+
+                        <div class="donation-type">
+                            <h3>Donation Type</h3>
+                            <div class="type-options">
+                                <label class="radio-option">
+                                    <input type="radio" name="donationType" value="one-time" checked>
+                                    <span class="radio-custom"></span>
+                                    <span class="radio-label">One-time Donation</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="donationType" value="monthly">
+                                    <span class="radio-custom"></span>
+                                    <span class="radio-label">Monthly Donation</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="amount-selection">
+                            <h3>Select Amount</h3>
+                            <div class="amount-buttons">
+                                <button type="button" class="amount-btn" data-amount="500">₹500</button>
+                                <button type="button" class="amount-btn" data-amount="1000">₹1,000</button>
+                                <button type="button" class="amount-btn" data-amount="2500">₹2,500</button>
+                                <button type="button" class="amount-btn" data-amount="5000">₹5,000</button>
+                                <button type="button" class="amount-btn" data-amount="10000">₹10,000</button>
+                                <button type="button" class="amount-btn other-amount">Other</button>
+                            </div>
+                            <div class="custom-amount" style="display: none;">
+                                <input type="number" id="customAmount" placeholder="Enter amount" min="100">
+                            </div>
+                            <input type="hidden" id="selectedAmount" name="amount">
+                        </div>
+
+                        <div class="donation-purpose">
+                            <h3>Donation Purpose</h3>
+                            <select id="purpose" name="purpose" required>
+                                <option value="">Select purpose</option>
+                                <option value="education">Education Programs</option>
+                                <option value="healthcare">Healthcare Initiatives</option>
+                                <option value="women-empowerment">Women Empowerment</option>
+                                <option value="environment">Environmental Conservation</option>
+                                <option value="community">Community Development</option>
+                                <option value="child-welfare">Child Welfare</option>
+                                <option value="general">General Fund</option>
+                            </select>
+                        </div>
+
+                        <div class="donor-info">
+                            <h3>Your Information</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="donorName">Full Name <span style="color: var(--primary-pink);">*</span></label>
+                                    <input type="text" id="donorName" name="donorName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="donorEmail">Email Address <span style="color: var(--primary-pink);">*</span></label>
+                                    <input type="email" id="donorEmail" name="donorEmail" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="donorPhone">Phone Number</label>
+                                    <input type="tel" id="donorPhone" name="donorPhone">
+                                </div>
+                                <div class="form-group">
+                                    <label for="donorAddress">Address</label>
+                                    <input type="text" id="donorAddress" name="donorAddress" placeholder="City, State">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="donorMessage">Message (Optional)</label>
+                                <textarea id="donorMessage" name="donorMessage" placeholder="Share why you're donating or any special message..."></textarea>
+                            </div>
+                        </div>
+
+                        <div class="anonymous-donation">
+                            <input type="checkbox" id="anonymous" name="anonymous">
+                            <label for="anonymous">I wish to donate anonymously</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            <i class="fas fa-heart"></i>
+                            Complete Donation
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="donation-reviews">
+        <div class="container">
+            <h2>What Our Donors Say</h2>
+            <div class="reviews-grid">
+                <div class="review-item">
+                    <div class="review-content">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"Unity Foundation's transparency and dedication impressed me. I can see exactly how my donation is making a difference in children's education."</p>
+                    </div>
+                    <div class="review-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <div class="author-name">Amit Sharma</div>
+                            <div class="author-donation">Monthly Donor - <span class="donation-amount">₹2,000</span></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-item">
+                    <div class="review-content">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"Supporting Unity Foundation has been incredibly rewarding. Their healthcare camps have reached so many underserved communities."</p>
+                    </div>
+                    <div class="review-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <div class="author-name">Dr. Priya Patel</div>
+                            <div class="author-donation">One-time Donor - <span class="donation-amount">₹10,000</span></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-item">
+                    <div class="review-content">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"The women empowerment programs funded by donors like us are truly life-changing. I've seen the impact firsthand."</p>
+                    </div>
+                    <div class="review-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <div class="author-name">Kavita Rao</div>
+                            <div class="author-donation">Regular Donor - <span class="donation-amount">₹1,500</span></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-item">
+                    <div class="review-content">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"Unity Foundation's work in environmental conservation aligns with my values. Every rupee donated creates visible change."</p>
+                    </div>
+                    <div class="review-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <div class="author-name">Rajesh Kumar</div>
+                            <div class="author-donation">Corporate Sponsor - <span class="donation-amount">₹50,000</span></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-item">
+                    <div class="review-content">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"As a student, I donate small amounts monthly. Unity Foundation makes me feel that every contribution matters, no matter the size."</p>
+                    </div>
+                    <div class="review-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <div class="author-name">Sneha Gupta</div>
+                            <div class="author-donation">Student Donor - <span class="donation-amount">₹500</span></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-item">
+                    <div class="review-content">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"The detailed reports and updates Unity Foundation provides give me confidence that my donations are being used effectively."</p>
+                    </div>
+                    <div class="review-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <div class="author-name">Mahesh Agarwal</div>
+                            <div class="author-donation">Annual Donor - <span class="donation-amount">₹25,000</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="success-stories">
+        <div class="container">
+            <h2>Success Stories Funded by Donations</h2>
+            <p>See how your contributions are creating real, lasting change in communities across India</p>
+            <div class="stories-grid">
+                <div class="story-item">
+                    <span class="story-category">Education</span>
+                    <h3 class="story-title">Meera's Dream School</h3>
+                    <p class="story-content">With donations totaling ₹2,50,000, we built a primary school in rural Rajasthan where Meera and 120 other children now receive quality education. Meera, who used to walk 5km daily to the nearest school, now dreams of becoming a teacher.</p>
+                    <div class="story-impact">
+                        <div class="impact-label">Children Benefited:</div>
+                        <div class="impact-value">120 Students</div>
+                    </div>
+                </div>
+                
+                <div class="story-item">
+                    <span class="story-category">Healthcare</span>
+                    <h3 class="story-title">Mobile Medical Units</h3>
+                    <p class="story-content">Donor contributions of ₹1,80,000 funded our mobile medical units that now serve 15 remote villages. Last month alone, we provided free healthcare to over 800 people, including prenatal care that saved both mother and child.</p>
+                    <div class="story-impact">
+                        <div class="impact-label">People Served:</div>
+                        <div class="impact-value">800+ Patients</div>
+                    </div>
+                </div>
+                
+                <div class="story-item">
+                    <span class="story-category">Women Empowerment</span>
+                    <h3 class="story-title">Sunita's Success Story</h3>
+                    <p class="story-content">Thanks to ₹45,000 in donations for our vocational training program, Sunita learned tailoring skills and now runs her own business, earning ₹12,000 monthly. She has trained 25 other women in her village.</p>
+                    <div class="story-impact">
+                        <div class="impact-label">Women Trained:</div>
+                        <div class="impact-value">25 Women</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="payment-methods">
+        <div class="container">
+            <h2>Secure Payment Methods</h2>
+            <p>We accept multiple payment methods to make donating convenient and secure</p>
+            <div class="payment-options">
+                <div class="payment-option">
+                    <i class="fas fa-credit-card"></i>
+                    <span>Credit/Debit Card</span>
+                </div>
+                <div class="payment-option">
+                    <i class="fas fa-university"></i>
+                    <span>Net Banking</span>
+                </div>
+                <div class="payment-option">
+                    <i class="fas fa-mobile-alt"></i>
+                    <span>UPI</span>
+                </div>
+                <div class="payment-option">
+                    <i class="fas fa-wallet"></i>
+                    <span>Digital Wallets</span>
+                </div>
+                <div class="payment-option">
+                    <i class="fas fa-money-check"></i>
+                    <span>Bank Transfer</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-hands-helping"></i>
+                        <span>Unity Foundation</span>
+                    </div>
+                    <p>Creating positive change in communities through compassion, dedication, and unity.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="donate.html">Donate</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-envelope"></i> info@unityfoundation.org</p>
+                    <p><i class="fas fa-phone"></i> +91 80973 26888</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Mumbai, Maharashtra</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Unity Foundation. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="donate.js"></script>
+</body>
+</html>
